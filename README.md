@@ -1,22 +1,24 @@
-<h1 align="center">Hi 👋 I'm Shyngys Baizhan</h1>
+# Hi, I’m Shyngys Baizhan 👋
 
-# 💫 About Me:
-I am a fourth-year electrical and computer engineering student at Nazarbayev University, passionate about exploring the realms of coding, machine learning, and building robust applications.
+I studied electrical and computer engineering at Nazarbayev University. I build machine learning models in Python and backend applications with Spring Boot and PostgreSQL.
 
-## 🚀 What I'm Up To
+## Astana snowfall benchmark
 
-- 🤖 Exploring Machine Learning with [scikit-learn](https://scikit-learn.org/)
-- 💻 Building Spring Boot applications with PostgreSQL
-- 🚀 Building projects to enhance my resume
-- 🌐 Developing AI chat bots and agents for SAAS businesses
+Can a dry weather report at Astana Airport tell us whether snow will be falling there 30 minutes later? I compared a seasonal baseline and four machine learning models across eight winters of archived observations.
 
-Check out my [https://soyelshyngys-portfolio.vercel.app/]
+On the final winter, airport-only logistic regression caught 14 of 165 snowfall onsets and raised 23 false alerts. The repository includes the missed cases alongside the hits. You can replay one forecast and check all 5,145 scored half-hours offline. [Explore the Astana snowfall benchmark](https://github.com/soyelshyngys/astana-snowfall-nowcast)
 
-## 🌐 Connect with me:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shyngys-baizhan-70a899220/)
+## Other work
 
-# 💻 Tech Stack:
-Languages: 
+- I also work on computer vision, including [brain tumor segmentation](https://github.com/soyelshyngys/Brain-Tumor-Segmentation-Research).
+- On the application side, I build backend services and develop chatbots and agents for SaaS businesses.
+
+[Portfolio](https://soyelshyngys-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/shyngys-baizhan-70a899220/)
+
+## 💻 Tech stack
+
+**Languages**
+
 ![Python](https://img.shields.io/badge/python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white) 
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white) 
 ![SQL](https://img.shields.io/badge/sql-%2307405e.svg?style=for-the-badge&logo=postgresql&logoColor=white) 
@@ -26,12 +28,14 @@ Languages:
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) 
 ![VHDL](https://img.shields.io/badge/VHDL-%234C709D.svg?style=for-the-badge&logo=V&logoColor=white)
 
-Developer Tools: 
+**Developer tools**
+
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) 
 ![PowerBI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) 
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 
-Libraries/Frameworks: 
+**Libraries, frameworks and platforms**
+
 ![AWS](https://img.shields.io/badge/AWS-%23232F3E.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) 
 ![ReactJS](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white) 
