@@ -1,6 +1,7 @@
-# Hi, I’m Shyngys Baizhan 👋
+<h1 align="center">Hi 👋 I'm Shyngys Baizhan</h1>
 
-I studied electrical and computer engineering at Nazarbayev University. I build machine learning models in Python and backend applications with Spring Boot and PostgreSQL.
+# 💫 About Me:
+I am a fourth-year electrical and computer engineering student at Nazarbayev University, passionate about exploring the realms of coding, machine learning, and building robust applications.
 
 ## Astana snowfall benchmark
 
