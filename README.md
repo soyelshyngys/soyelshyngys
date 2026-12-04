@@ -22,7 +22,7 @@ I fine-tuned Whisper large-v3-turbo in two stages. On the same 30 hours of Kazak
 
 ### Brain tumor segmentation
 
-For my university capstone, I compared segmentation models on BraTS 2020 brain MRI scans. The 3D U-Net segmented edema more reliably than necrotic/core tissue, with Dice scores of 0.76 and 0.59 respectively. [View the notebooks and per-region results](https://github.com/soyelshyngys/Brain-Tumor-Segmentation-Research)
+For my university capstone, I compared segmentation models on BraTS 2020 brain MRI scans. The DeepLabV3+ notebook reports validation soft Dice scores by tumor region, from 0.69 for necrotic/core tissue to 0.77 for edema. [View the notebooks and per-region results](https://github.com/soyelshyngys/Brain-Tumor-Segmentation-Research)
 
 ## 🌐 Connect with me
 
