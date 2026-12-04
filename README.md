@@ -3,6 +3,19 @@
 # 💫 About Me:
 I am a fourth-year electrical and computer engineering student at Nazarbayev University, passionate about exploring the realms of coding, machine learning, and building robust applications.
 
+## 🚀 What I'm Up To
+
+- 🤖 Exploring Machine Learning with [scikit-learn](https://scikit-learn.org/)
+- 💻 Building Spring Boot applications with PostgreSQL
+- 🚀 Building projects to enhance my resume
+- 🌐 Developing AI chat bots and agents for SAAS businesses
+
+Check out my [portfolio](https://soyelshyngys-portfolio.vercel.app/).
+
+## 🌐 Connect with me:
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shyngys-baizhan-70a899220/)
+
 ## Astana snowfall benchmark
 
 Can a dry weather report at Astana Airport tell us whether snow will be falling there 30 minutes later? I compared a seasonal baseline and four machine learning models across eight winters of archived observations.
@@ -13,8 +26,6 @@ On the final winter, airport-only logistic regression caught 14 of 165 snowfall 
 
 - I also work on computer vision, including [brain tumor segmentation](https://github.com/soyelshyngys/Brain-Tumor-Segmentation-Research).
 - On the application side, I build backend services and develop chatbots and agents for SaaS businesses.
-
-[Portfolio](https://soyelshyngys-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/shyngys-baizhan-70a899220/)
 
 ## 💻 Tech stack
 
